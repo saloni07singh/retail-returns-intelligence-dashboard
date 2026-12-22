@@ -6,6 +6,10 @@ An interactive Python-based retail analytics application for validating transact
 
 **Streamlit Application:** https://retail-returns-intelligence-saloni.streamlit.app/
 
+## Application Preview
+
+![Retail Returns Intelligence Dashboard](dashboard.png)
+
 ## Project Overview
 
 Retail Returns Intelligence is a modular data analytics application built using Python, Pandas, Streamlit and Plotly.
