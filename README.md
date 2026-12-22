@@ -4,7 +4,7 @@ An interactive Python-based retail analytics application for validating transact
 
 ## Live Demo
 
-**Streamlit Application:** Add your deployed application URL here.
+**Streamlit Application:** https://retail-returns-intelligence-saloni.streamlit.app/
 
 ## Project Overview
 
@@ -85,10 +85,6 @@ streamlit run app.py
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-## Application Preview
-
-Add application screenshots in the `screenshots/` directory.
 
 ## Engineering Concepts Demonstrated
 
